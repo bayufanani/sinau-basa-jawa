@@ -1,0 +1,7 @@
+images {
+  image: "/assets/img/Box_Orange_Rounded.png"
+}
+images {
+  image: "/assets/img/ChatGPT Image Aug 8, 2025, 05_29_49 AM (1).png"
+}
+extrude_borders: 2

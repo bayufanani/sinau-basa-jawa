@@ -1,0 +1,47 @@
+textures {
+  name: "ui"
+  texture: "/assets/atlas/ui.atlas"
+}
+nodes {
+  position {
+    x: 484.0
+    y: 77.0
+  }
+  scale {
+    x: 0.14
+    y: 0.14
+    z: 0.14
+  }
+  size {
+    x: 5510.0
+    y: 1010.0
+  }
+  type: TYPE_BOX
+  texture: "ui/Box_Orange_Rounded"
+  id: "box"
+  inherit_alpha: true
+  slice9 {
+    x: 250.0
+    y: 250.0
+    z: 250.0
+    w: 250.0
+  }
+}
+nodes {
+  position {
+    x: 486.0
+    y: 384.0
+  }
+  scale {
+    x: 0.2888
+    y: 0.2888
+    z: 0.2888
+  }
+  type: TYPE_BOX
+  texture: "ui/ChatGPT Image Aug 8, 2025, 05_29_49 AM (1)"
+  id: "box1"
+  inherit_alpha: true
+  size_mode: SIZE_MODE_AUTO
+}
+material: "/builtins/materials/gui.material"
+adjust_reference: ADJUST_REFERENCE_PARENT
